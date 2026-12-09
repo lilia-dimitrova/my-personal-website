@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Lilia Dimitrova – Designer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600&family=Great+Vibes&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!--
+  QUICK GUIDE
+  - style.css  = how everything looks (colors, sizes, layout)
+  - script.js  = what moves (typing text, popups, contact form)
+  - assets/    = all your pictures. To change a picture, replace the file
+                 in the assets folder and keep the SAME file name.
+  - Case studies and the CEO email are edited at the top of script.js
+-->
+<header><div class="wrap">
+  <!-- LOGO in the menu: assets/logo-header.webp -->
+  <a class="logo" href="#home" aria-label="Lilia Dimitrova, home"><img src="assets/logo-header.webp" alt="Lilia Dimitrova" width="720" height="128"></a>
+  <nav aria-label="Main"><a href="#home">Home</a><a href="#about-photo">About</a><a href="#projects">Projects</a><a href="#reach">Contact</a></nav>
+</div></header>
+
+<main>
+<section id="home" class="wrap hero">
+  <div class="intro">
+    <h1 aria-label="Hi, I’m Lilia Dimitrova, Designer, Developer, Dreamer">Hi, I’m Lilia<br>Dimitrova<br><span class="tw" aria-hidden="true"><span>D</span><span id="typed">esigner</span><span class="caret"></span></span></h1>
+    <p class="sub">Welcome to my creative universe</p>
+    <div class="btns"><a class="btn" href="#reach">Contact me</a><!-- CV BUTTON: the PDF is assets/Lilia-Dimitrova-CV.pdf. To use a new CV, replace that file and keep the SAME name. -->
+    <a class="btn" href="assets/Lilia-Dimitrova-CV.pdf" download="Lilia-Dimitrova-CV.pdf" id="cv">Download CV</a></div>
+  </div>
+  <!-- YOUR PORTRAIT: assets/portrait.webp (a transparent image works best) -->
+  <div class="portrait"><img src="assets/portrait.webp" alt="Portrait of Lilia Dimitrova" width="820" height="898"></div>
+</section>
+
+<section id="about" class="wrap">
+  <h2 class="sec">About me</h2>
+  <div class="about" id="about-photo" style="scroll-margin-top:0px">
+    <!-- ABOUT PHOTO: assets/about-photo.jpg -->
+    <img src="assets/about-photo.jpg" alt="Lilia with her daughters">
+    <div class="txt">
+      <!-- ABOUT TEXT: edit the two paragraphs below -->
+      <p>I’m a graphic designer with over 10 years of experience creating brand identities. Over the years, my work has naturally expanded into web design, animation, social media and digital marketing, and every day it is ‘only one more thing’… till the next day.</p>
+      <p>My academic background includes a Master’s degree in Marketing and a Bachelor’s degree in International Economics.</p>
+      </div>
+  </div>
+</section>
+
+<section id="projects" class="wrap">
+  <h2 class="sec">Logo Design</h2>
+  <!-- LOGOS: one <div class="lg"> per logo. To add one, copy a line, change src and alt. -->
+  <div class="logos" id="logos">
+    <div class="lg"><img src="assets/logos/my-stylo-logo.webp" alt="My Stylo" style="width:60.2%" width="369" height="244"></div>
+    <div class="lg"><img src="assets/logos/lucky-road-logo.webp" alt="Lucky Road" style="width:71.5%" width="369" height="173"></div>
+    <div class="lg"><img src="assets/logos/kuche-bg-logo.webp" alt="Kuche BG" style="width:88.0%" width="380" height="94"></div>
+    <div class="lg"><img src="assets/logos/nicnc-logo.webp" alt="NICNC" style="width:86.5%" width="368" height="118"></div>
+    <div class="lg"><img src="assets/logos/svobodna-zona-logo.webp" alt="Svobodna Zona" style="width:83.6%" width="408" height="140"></div>
+    <div class="lg"><img src="assets/logos/abv-3-logo.webp" alt="ABV-3" style="width:37.5%" width="185" height="271"></div>
+    <div class="lg"><img src="assets/logos/daily-travel-guide-logo.webp" alt="Daily Travel Guide" style="width:65.7%" width="338" height="188"></div>
+    <div class="lg"><img src="assets/logos/gray-duck-logo.webp" alt="Gray Duck" style="width:72.2%" width="326" height="150"></div>
+    <div class="lg"><img src="assets/logos/athlete-street-apparel-logo.webp" alt="Athlete Street Apparel" style="width:69.9%" width="336" height="165"></div>
+    <div class="lg"><img src="assets/logos/cabrio-bar-logo.webp" alt="Cabrio Bar" style="width:57.3%" width="295" height="216"></div>
+    <div class="lg"><img src="assets/logos/nin-logo.webp" alt="NIN" style="width:48.5%" width="192" height="196"></div>
+    <div class="lg"><img src="assets/logos/gaziro-logo.webp" alt="Gaziro" style="width:69.8%" width="280" height="138"></div>
+    <div class="lg"><img src="assets/logos/food-box-logo.webp" alt="Food Box" style="width:63.9%" width="257" height="151"></div>
+    <div class="lg"><img src="assets/logos/infinite-logo.webp" alt="Infinite" style="width:88.0%" width="326" height="70"></div>
+    <div class="lg"><img src="assets/logos/umani-logo.webp" alt="Umani" style="width:49.0%" width="238" height="238"></div>
+  </div>
+
+  <h2 class="sec">Projects</h2>
+  <div id="cases"></div>
+</section>
+
+<section class="universe" aria-label="Lilia Dimitrova">
+  <!-- PLANETS -->
+  <img class="p-blue" src="assets/planet-blue.webp" alt="" width="520" height="485">
+  <img class="p-saturn" src="assets/planet-saturn.webp" alt="" width="700" height="323">
+  <!-- YOUR NAME (as a picture) -->
+  <h2 class="uname"><img src="assets/name.webp" alt="Lilia Dimitrova" width="1000" height="137"></h2>
+  <!-- ILLUSTRATION of the girl at the desk -->
+  <img class="girl" src="assets/girl-desk.webp" alt="Illustration of a designer working at a desk" width="820" height="687">
+</section>
+<!-- PHONE AND EMAIL: change them in the box below -->
+<section id="reach" class="wrap callout" aria-label="Get in touch">
+  <p>Call me now on <a href="tel:+359892473112">+359892473112</a> or email me at <a href="mailto:dimitrova.contact@abv.bg">dimitrova.contact@abv.bg</a></p>
+  <p class="sm">or use the contact form below</p>
+</section>
+
+<section id="contact" class="wrap">
+  <h2 class="sec">Contact</h2>
+  <div class="contact">
+    <form id="form">
+      <label>Name<input name="name" required autocomplete="name"></label>
+      <label>Email<input name="email" type="email" required autocomplete="email"></label>
+      <label>Message<textarea name="message" required></textarea></label>
+      <button class="btn" type="submit">Send a message</button>
+      <p id="status" role="status"></p>
+    </form>
+  </div>
+</section>
+</main>
+<footer>© Lilia Dimitrova 2026</footer>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="mtitle" hidden>
+  <div class="box">
+    <button class="x" id="mclose" aria-label="Close project">&times;</button>
+    <div id="mdefault">
+    <h3 id="mtitle"></h3>
+    <!-- script.js fills the pictures and the text for each project -->
+    <div class="gal"></div>
+    <p></p>
+    </div>
+    <div id="mrich" hidden></div>
+  </div>
+</div>
+
+<!-- All the movement and popups are in script.js -->
+<script src="script.js"></script>
+</body>
+</html>
